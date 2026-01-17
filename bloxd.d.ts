@@ -2,6 +2,7 @@
 /**
  * Bloxd Code Block / Code Board API types, adapted from
  * documentation at https://github.com/Bloxdy/code-api
+ * Unofficial; not affiliated with bloxd.
  */
 
 // Make this file a module so declare global works
